@@ -1,5 +1,5 @@
 [English](README.md) | **[Tiếng Việt](README_VI.md)**
-
+<img width="1280" height="720" alt="2026122319190900" src="https://github.com/user-attachments/assets/45e97a1d-3992-4990-9b95-d507fd2141ea" />
 # Dynomite-NX — Dynomite! Deluxe cho Nintendo Switch
 
 Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game kinh điển *Dynomite! Deluxe* (Bắn Trứng Khủng Long) của PopCap trên **Nintendo Switch** (Atmosphère homebrew), xây dựng trực tiếp trên `libnx`, `EGL/GLESv2`, `audout` và `hid`.
@@ -11,7 +11,7 @@ Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game k
 ---
 
 ## Tính năng nổi bật
-
+<img width="1280" height="720" alt="2026122319122500" src="https://github.com/user-attachments/assets/828acd59-42af-45c7-b02f-77928ba6c6bc" />
 - **Đầy đủ 4 chế độ chơi gốc**:
   - **Endless Puzzle (Chơi Vô Tận)** — Sinh tồn trước tường trứng dâng liên tục và cẩn thận chim Whirley.
   - **Stomped Puzzle (Vượt 30 Màn)** — Toàn bộ 30 màn giải đố chính thức đọc trực tiếp từ `DEFAULT.EGG` + cơ chế Khủng Long Mẹ dậm chân.
@@ -32,7 +32,7 @@ Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game k
   - Hỗ trợ nạp font UTF-8 tùy chọn (`data/vi_fonts.bin`) cho các bản dịch của cộng đồng.
 
 ---
-
+<img width="1280" height="720" alt="2026122319055400" src="https://github.com/user-attachments/assets/f60dde36-93ae-466b-b420-f706af46f9db" />
 ## Bảng điều khiển
 
 | Thao tác | Chức năng |
