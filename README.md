@@ -42,7 +42,7 @@ A native **C++20 / OpenGL ES 2.0** engine port of PopCap's classic *Dynomite! De
 | **Left Stick / Right Stick / D-Pad** | Aim slingshot / Navigate menus |
 | **A / ZR / R** | Fire egg / Confirm |
 | **B / X / ZL** | Swap current & next egg / Back |
-| **L / R** (Main Menu) | Change difficulty (`Easy` / `Normal` / `Hard`) |
+| **L D-pad / R D-pad** (Main Menu) | Change difficulty (`Easy` / `Normal` / `Hard`) |
 | **Plus (`+`)** | Open Pause Menu (in-game) |
 | **Minus (`-`)** | Toggle `16:9 Full` ↔ `4:3 Classic` |
 
