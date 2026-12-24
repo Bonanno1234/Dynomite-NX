@@ -1,5 +1,5 @@
+**[English](README.md)** | [Tiếng Việt](README_VI.md)
 
-<img width="1280" height="720" alt="2026122411091900" src="https://github.com/user-attachments/assets/536f4087-0bd8-41af-8908-e2b4044510a3" />
 # Dynomite-NX — Dynomite! Deluxe for Nintendo Switch
 
 A native **C++20 / OpenGL ES 2.0** engine port of PopCap's classic *Dynomite! Deluxe* for **Nintendo Switch** (Atmosphère homebrew), built directly on `libnx`, `EGL/GLESv2`, `audout`, and `hid`.
@@ -11,7 +11,7 @@ A native **C++20 / OpenGL ES 2.0** engine port of PopCap's classic *Dynomite! De
 ---
 
 ## Features
-<img width="1280" height="720" alt="2026122411092200" src="https://github.com/user-attachments/assets/ea9b1c31-416e-4c80-9a4c-40c79ba169c5" />
+
 - **All 4 Official Game Modes**:
   - **Endless Puzzle** — Survive rising walls of eggs and watch out for Whirley!
   - **Stomped Puzzle** — All 30 official puzzles parsed directly from `DEFAULT.EGG` + Mama Dino stomp mechanic.
@@ -30,7 +30,7 @@ A native **C++20 / OpenGL ES 2.0** engine port of PopCap's classic *Dynomite! De
   - High scores & settings saved automatically to your SD card.
 - **Community Localization Ready**:
   - Supports optional UTF-8 bitmap font overrides (`data/vi_fonts.bin`) for fan translations.
-<img width="1280" height="720" alt="2026122411092600" src="https://github.com/user-attachments/assets/8e497088-58c7-426a-af05-533245afdcc9" />
+
 ---
 
 ## Controls
