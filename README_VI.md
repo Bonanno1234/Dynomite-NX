@@ -41,7 +41,7 @@ Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game k
 | **Cần Trái / Cần Phải / D-Pad** | Xoay ná ngắm bắn / Di chuyển menu |
 | **A / ZR / R** | Bắn trứng / Xác nhận |
 | **B / X / ZL** | Đổi trứng hiện tại & trứng tiếp theo / Quay lại |
-| **L / R** (tại Menu chính) | Đổi độ khó (`Easy` / `Normal` / `Hard`) |
+| **L d-pad / R d-pad** (tại Menu chính) | Đổi độ khó (`Easy` / `Normal` / `Hard`) |
 | **Nút `+` (Plus)** | Mở Menu Tạm dừng (Pause) trong game |
 | **Nút `-` (Minus)** | Chuyển nhanh tỷ lệ `16:9 Full` ↔ `4:3 Classic` |
 
