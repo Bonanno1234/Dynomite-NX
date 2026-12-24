@@ -11,7 +11,7 @@ Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game k
 ---
 
 ## Tính năng nổi bật
-<img width="1280" height="720" alt="2026122319122500" src="https://github.com/user-attachments/assets/828acd59-42af-45c7-b02f-77928ba6c6bc" />
+<img width="1280" height="720" alt="2026122319193100" src="https://github.com/user-attachments/assets/f604b085-9398-4f98-9c64-a03f0f64c6fa" />
 - **Đầy đủ 4 chế độ chơi gốc**:
   - **Endless Puzzle (Chơi Vô Tận)** — Sinh tồn trước tường trứng dâng liên tục và cẩn thận chim Whirley.
   - **Stomped Puzzle (Vượt 30 Màn)** — Toàn bộ 30 màn giải đố chính thức đọc trực tiếp từ `DEFAULT.EGG` + cơ chế Khủng Long Mẹ dậm chân.
@@ -30,7 +30,7 @@ Bản port engine gốc viết bằng **C++20 / OpenGL ES 2.0** cho tựa game k
   - Tự động lưu điểm cao (High Scores) và cài đặt ra thẻ nhớ SD (`sdmc:/switch/dynomite/save/`).
 - **Sẵn sàng cho cộng đồng dịch thuật**:
   - Hỗ trợ nạp font UTF-8 tùy chọn (`data/vi_fonts.bin`) cho các bản dịch của cộng đồng.
-
+<img width="1280" height="720" alt="2026122319194600" src="https://github.com/user-attachments/assets/2ad76459-5a9f-4ba0-89ee-ecfa48c427b1" />
 ---
 <img width="1280" height="720" alt="2026122319055400" src="https://github.com/user-attachments/assets/f60dde36-93ae-466b-b420-f706af46f9db" />
 ## Bảng điều khiển
