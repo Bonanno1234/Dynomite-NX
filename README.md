@@ -1,5 +1,6 @@
 **[English](README.md)** | [Tiếng Việt](README_VI.md)
-<img width="1280" height="720" alt="2026122319190900" src="https://github.com/user-attachments/assets/a7823f14-55aa-43da-809e-b018e20c4929" />
+<img width="1280" height="720" alt="dino" src="https://github.com/user-attachments/assets/3656c6e1-ba42-424d-9199-e713c55393b3" />
+
 # Dynomite-NX — Dynomite! Deluxe for Nintendo Switch
 
 A native **C++20 / OpenGL ES 2.0** engine port of PopCap's classic *Dynomite! Deluxe* for **Nintendo Switch** (Atmosphère homebrew), built directly on `libnx`, `EGL/GLESv2`, `audout`, and `hid`.
